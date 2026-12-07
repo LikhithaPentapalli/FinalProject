@@ -1,9 +1,9 @@
-# YapLab — personal MVP
+# SpeachLab — personal MVP
 
 A playful web app for practicing spontaneous speaking, explanation, and knowledge recall.
 
 ## What works in this MVP
-- Free Yap, Knowledge Yap, Random Yap
+- Free Mode, Knowledge Mode, Random Mode
 - Browser microphone recording + replay
 - Real waveform analysis in-browser: duration, silence ratio, long pauses, energy variation
 - OpenAI `gpt-transcribe` transcription
